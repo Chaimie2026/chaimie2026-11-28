@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.404.title">頁面走丟了 · 柴米 Chaimie</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0b0d12" />
+  <script>
+    /* 自動推斷站點根路徑：兼容「使用者名.github.io」與「專案頁」兩種託管方式 */
+    (function () {
+      if (location.protocol === "file:") {
+        document.write('<base href="./">');
+        return;
+      }
+      var segs = location.pathname.split("/").filter(Boolean);
+      var base = "/";
+      if (segs.length) {
+        base = /\.github\.io$/i.test(segs[0]) ? "/" : "/" + segs[0] + "/";
+      }
+      document.write('<base href="' + base + '">');
+    })();
+  </script>
+  <link rel="icon" href="assets/img/favicon-64.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">
+        <a class="brand__mark" href="https://b23.tv/xc0oCOj" target="_blank" rel="noopener" aria-label="Bilibili">
+          <img src="assets/img/logo.png" alt="柴米 Chaimie 標誌" width="32" height="32" />
+        </a>
+        <a class="brand__text" href="index.html">
+          <span>柴米</span>
+          <span class="brand__sub">CHAIMIE</span>
+        </a>
+      </div>
+      <nav class="site-nav" aria-label="主導覽">
+        <a href="index.html" data-i18n="nav.home">首頁</a>
+        <a href="index.html#posts" data-i18n="nav.posts">文章</a>
+        <a href="about.html" data-i18n="nav.about">關於</a>
+      </nav>
+      <div style="display:flex;gap:8px;align-items:center">
+        <div class="lang-switch" role="group" aria-label="語言 / Language">
+          <button type="button" data-lang-btn="zh-Hant" aria-pressed="true">繁</button>
+          <button type="button" data-lang-btn="zh-Hans" aria-pressed="false">简</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="切換明暗主題">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4.2" />
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5Z" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <div class="error-page">
+      <div>
+        <p class="error-page__code">404</p>
+        <h1 data-i18n="e404.title">這一頁好像不存在</h1>
+        <p data-i18n="e404.desc">連結可能已經失效，或文章被移到別處了。</p>
+        <a class="btn" href="index.html" data-i18n="e404.btn">回到首頁</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__bottom" style="border-top:0;margin-top:0;padding-top:0">
+        <span data-i18n="footer.rights">© 2026 柴米（Chaimie） · 保留所有權利</span>
+        <span data-i18n="footer.hosted">由 GitHub Pages 託管 · 純靜態零依賴</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
